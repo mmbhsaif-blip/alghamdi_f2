@@ -1,0 +1,32 @@
+{
+  "staff": {
+    "1001": {
+      "id": "1001",
+      "name": "سارة الرويلي",
+      "type": "contract",
+      "token": null
+    },
+    "1002": {
+      "id": "1002",
+      "name": "منيرة العنزي",
+      "type": "contract",
+      "token": null
+    },
+    "1004": {
+      "id": "1004",
+      "name": "حصة العتيبي",
+      "type": "contract",
+      "token": null
+    }
+  },
+  "schoolLocation": {
+    "lat": 24.7136,
+    "lng": 46.6753,
+    "radius": 100
+  },
+  "timings": {
+    "checkInStart": "06:00",
+    "checkInLate": "06:45",
+    "checkOutTime": "13:00"
+  }
+}
